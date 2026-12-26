@@ -1,5 +1,5 @@
 # AutoTriage: Complaint Management System
-
+![image alt](https://github.com/Kamal-Tenneti-Analyst/AutoTriage-Complaint-Management-System/blob/842762f1b3dd1a78ce1b5ae803170e568d871cad/WatsonX%20agent/Screenshot%202026-12-26%20153912.png)
 > A rules engine sorts, a person decides.
 
 ## Problem
